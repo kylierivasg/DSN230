@@ -1,1 +1,7 @@
+#Premier module
 
+Nous avons commencé par les bases avec le Circuit Playground. Pour le premier projet, j'ai créé un toutou cyberpunk : quand on appuyait sur un bouton, par exemple le bouton A ou le bouton B, l'expression du toutou changeait. Ce module m'a appris les bases du code. Il m'a aussi appris à aller plus loin que le code lui-même, en développant des concepts autour de celui-ci.
+
+Nous avons aussi commencé à apprendre le logiciel Arduino. J'ai créé un beatmaker : le bouton A et le bouton B produisaient chacun un ton différent, et appuyer sur les deux en même temps produisait un troisième ton. Des lumières roses et vertes s'allumaient aussi en même temps que les différents sons.
+
+Enfin, nous avons appris les bases des e-textiles, ce qui nous a été très utile pour le projet du module 3.
